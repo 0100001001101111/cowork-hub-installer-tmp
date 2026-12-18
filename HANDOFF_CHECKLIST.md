@@ -1,6 +1,22 @@
 # Quick Human-Only Handoff Checklist
 
-Everything technical is handled automatically by the CLI. These are the **only 2 moments** that require a human click (total ~3–4 minutes):
+Everything technical is handled automatically by the CLI. These are the **only short human steps** (total ~4–5 minutes):
+
+---
+
+## 0. Optional Free AI Overflow Keys (2 Minutes, $0, No Credit Card)
+
+Recommended for day-to-day work setups so hitting a 5-hour Google AI Pro cap never stalls her day:
+
+1. **Groq Free API (Best #1 overflow, fast & private-friendly):**
+   - Sign in at `https://console.groq.com` -> **API Keys** -> Create key -> paste into `.env` as `GROQ_API_KEY`.
+2. **Google AI Studio Free API (Optional — non-NDA tasks only!):**
+   - Sign in at `https://aistudio.google.com/apikey` -> Create API key -> paste into `.env` as `GEMINI_API_KEY`.
+   - *Skip this key if her hub handles NDA/client-confidential work, because Google's free API tier may use inputs to improve products (outside EEA/UK/CH).*
+3. **OpenRouter Free API (Optional 3rd overflow):**
+   - Sign in at `https://openrouter.ai/keys` -> Create key -> paste into `.env` as `OPENROUTER_API_KEY` (50 free requests/day with no card; a one-time $10 credit unlocks 1,000 free requests/day on `:free` models).
+
+*(Never print or paste live API keys back into chat once saved in `.env` with `chmod 600`.)*
 
 ---
 
@@ -37,5 +53,5 @@ Deploy my private Vercel app for `<GITHUB_OWNER>/<REPO_NAME>` (branch `main`):
 
 1. In Telegram's top **Search bar**, open **`@BotFather`** (blue verified check) -> `/newbot` -> copy the bot token to the CLI.
 2. On the **owner's phone**, search `@<new_bot_username>`, tap **Start**, and send the one-time pairing phrase printed by the CLI (`pair ...`).
-3. Hand the phone back—the CLI saves their numeric ID, clears the pairing message, starts the 24/7 services, and auto-pins their dashboard link at the top of their Telegram chat.
-4. *(Optional)* In their Gemini Notebook / NotebookLM, add `https://<domain>.vercel.app/feed/<FEED_TOKEN>` as a Website source.
+3. Hand the phone back—the CLI saves their numeric ID, clears the pairing message, starts the services, and auto-pins their dashboard link at the top of their Telegram chat.
+4. *(Optional)* In their Gemini Notebook / NotebookLM, add `https://<domain>.vercel.app/feed/<FEED_TOKEN>` as a Website source (best for non-NDA work or personal hubs; saves `agy` CLI quota for Q&A!).
